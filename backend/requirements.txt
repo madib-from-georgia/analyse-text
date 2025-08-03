@@ -1,0 +1,23 @@
+# Core FastAPI dependencies
+fastapi==0.104.1
+uvicorn==0.24.0
+sqlalchemy==2.0.23
+pydantic==2.5.0
+python-multipart==0.0.6
+aiofiles==23.2.1
+chardet==5.2.0
+httpx==0.25.2
+tenacity==8.2.3
+python-dotenv==1.0.0
+
+# NLP and Text Analysis dependencies (Updated 2025)
+keybert>=0.8.5                    # Современное извлечение ключевых слов (замена dostoevsky + yake)
+sentence-transformers>=3.3.1      # Семантический анализ и поддержка KeyBERT
+natasha>=1.6.0                    # Морфологический анализ русского языка
+bertopic>=0.16.4                  # Современное тематическое моделирование
+gensim>=4.3.3                     # Классическое LDA моделирование
+networkx>=3.4.2                   # Анализ связей и графов персонажей
+vaderSentiment>=3.3.2             # Анализ интенсивности эмоций
+textstat>=0.7.4                   # Стилометрические метрики
+scikit-learn>=1.6.0               # Машинное обучение и кластеризация
+numpy>=1.26.0                     # Численные вычисления (используется в sentence-transformers)

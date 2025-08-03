@@ -1,0 +1,46 @@
+{
+  "layers": {
+    "structural": {
+      "enabled": false,
+      "max_requests": 2,
+      "quality_threshold": 0.95,
+      "description": "Структурный анализ текста (отключен по умолчанию для упрощения отладки)"
+    },
+    "semantic": {
+      "enabled": false,
+      "max_requests": 2,
+      "quality_threshold": 0.95,
+      "description": "Семантический анализ текста (отключен по умолчанию для упрощения отладки)"
+    },
+    "character": {
+      "enabled": true,
+      "max_requests": 2,
+      "quality_threshold": 0.7,
+      "description": "Анализ персонажей - основная функция системы (активен по умолчанию, снижен порог для отладки)"
+    },
+    "contextual": {
+      "enabled": false,
+      "max_requests": 2,
+      "quality_threshold": 0.95,
+      "description": "Контекстуальный анализ (отключен по умолчанию для упрощения отладки)"
+    },
+    "relational": {
+      "enabled": false,
+      "max_requests": 2,
+      "quality_threshold": 0.95,
+      "description": "Реляционный анализ связей между персонажами (отключен по умолчанию для упрощения отладки)"
+    }
+  },
+  "enable_optimization": true,
+  "enable_validation": true,
+  "enable_quality_monitoring": false,
+  "quality_requirements": {
+    "speech_attribution_accuracy": 0.7,
+    "character_extraction_accuracy": 0.7,
+    "dialogue_coverage": 0.7,
+    "structural_completeness": 0.7,
+    "semantic_completeness": 0.7,
+    "contextual_completeness": 0.7,
+    "relational_completeness": 0.7
+  }
+}

@@ -1,0 +1,62 @@
+=== ЛОГ УСТАНОВКИ ЗАВИСИМОСТЕЙ NLP v3 ===
+Дата: 2025-08-02 01:56:19
+
+Успешные установки:
+  ✅ vaderSentiment - успешно
+  ✅ natasha - успешно
+  ✅ textstat - успешно
+  ✅ yake - успешно
+  ✅ bertopic - успешно
+  ✅ sentence-transformers - успешно
+  ✅ gensim - успешно
+
+Неудачные установки:
+  ❌ dostoevsky:   error: subprocess-exited-with-error
+  
+  × Getting requirements to build wheel did not run successfully.
+  │ exit code: 1
+  ╰─> [28 lines of output]
+      /Users/makishvili/projects/ai/analyse-text/.venv/bin/python: No module named pip
+      Traceback (most recent call last):
+        File "<string>", line 38, in __init__
+      ModuleNotFoundError: No module named 'pybind11'
+      
+      During handling of the above exception, another exception occurred:
+      
+      Traceback (most recent call last):
+        File "/Users/makishvili/projects/ai/analyse-text/.venv/lib/python3.11/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 389, in <module>
+          main()
+        File "/Users/makishvili/projects/ai/analyse-text/.venv/lib/python3.11/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 373, in main
+          json_out["return_val"] = hook(**hook_input["kwargs"])
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/Users/makishvili/projects/ai/analyse-text/.venv/lib/python3.11/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 143, in get_requires_for_build_wheel
+          return hook(config_settings)
+                 ^^^^^^^^^^^^^^^^^^^^^
+        File "/private/var/folders/f0/d8wh0qv93c78f17hjcljlv85r1n3k0/T/pip-build-env-fbfv5cnr/overlay/lib/python3.11/site-packages/setuptools/build_meta.py", line 331, in get_requires_for_build_wheel
+          return self._get_build_requires(config_settings, requirements=[])
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/private/var/folders/f0/d8wh0qv93c78f17hjcljlv85r1n3k0/T/pip-build-env-fbfv5cnr/overlay/lib/python3.11/site-packages/setuptools/build_meta.py", line 301, in _get_build_requires
+          self.run_setup()
+        File "/private/var/folders/f0/d8wh0qv93c78f17hjcljlv85r1n3k0/T/pip-build-env-fbfv5cnr/overlay/lib/python3.11/site-packages/setuptools/build_meta.py", line 512, in run_setup
+          super().run_setup(setup_script=setup_script)
+        File "/private/var/folders/f0/d8wh0qv93c78f17hjcljlv85r1n3k0/T/pip-build-env-fbfv5cnr/overlay/lib/python3.11/site-packages/setuptools/build_meta.py", line 317, in run_setup
+          exec(code, locals())
+        File "<string>", line 72, in <module>
+        File "<string>", line 41, in __init__
+      RuntimeError: pybind11 install failed.
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+error: subprocess-exited-with-error
+
+× Getting requirements to build wheel did not run successfully.
+│ exit code: 1
+╰─> See above for output.
+
+note: This error originates from a subprocess, and is likely not a problem with pip.
+
+
+Статус анализаторов:
+  BehaviorAnalyzer: ГОТОВ
+  EmotionAnalyzer: НЕ ГОТОВ (отсутствуют: dostoevsky)
+  StructureAnalyzer: НЕ ГОТОВ (отсутствуют: bertopic)
